@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="x-apple-disable-message-reformatting">
+<meta name="color-scheme" content="dark">
+<meta name="supported-color-schemes" content="dark">
+<title>Bid-a-Stack: The Tech IPL Auction</title>
+<!--[if mso]>
+<noscript>
+  <xml>
+    <o:OfficeDocumentSettings>
+      <o:PixelsPerInch>96</o:PixelsPerInch>
+    </o:OfficeDocumentSettings>
+  </xml>
+</noscript>
+<![endif]-->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap');
+
+  .black-ops-one-regular {
+    font-family: "Black Ops One", system-ui, Georgia, 'Times New Roman', serif !important;
+    font-weight: 400 !important;
+    font-style: normal;
+  }
+
+  html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    background-color: #030714;
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+  }
+  table, td {
+    border-collapse: collapse !important;
+    mso-table-lspace: 0pt !important;
+    mso-table-rspace: 0pt !important;
+  }
+  img {
+    border: 0;
+    outline: none;
+    text-decoration: none;
+    -ms-interpolation-mode: bicubic;
+    display: block;
+  }
+  a {
+    text-decoration: none;
+  }
+
+  .btn-gold:hover {
+    background-color: #FF8533 !important;
+  }
+  .btn-navy:hover {
+    background-color: #162252 !important;
+  }
+
+  @media only screen and (max-width: 640px) {
+    .outer-pad {
+      padding: 12px 8px !important;
+    }
+    .wrap {
+      width: 100% !important;
+      max-width: 100% !important;
+    }
+    .pad {
+      padding-left: 16px !important;
+      padding-right: 16px !important;
+    }
+    .col {
+      display: block !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      box-sizing: border-box !important;
+    }
+    .gap {
+      display: block !important;
+      width: 100% !important;
+      height: 14px !important;
+      font-size: 0 !important;
+      line-height: 0 !important;
+    }
+    .h1 {
+      font-size: 44px !important;
+      line-height: 48px !important;
+    }
+    .sub-hero {
+      font-size: 16px !important;
+      line-height: 22px !important;
+      letter-spacing: 2px !important;
+    }
+    .lot-title {
+      font-size: 26px !important;
+      line-height: 30px !important;
+    }
+    .bid-amount {
+      font-size: 26px !important;
+      line-height: 30px !important;
+    }
+    .logo-vitap {
+      width: 118px !important;
+      height: auto !important;
+    }
+    .logo-acm {
+      width: 48px !important;
+      height: 48px !important;
+    }
+    .auctioner-img {
+      width: 146px !important;
+      height: auto !important;
+    }
+    .stat-num {
+      font-size: 17px !important;
+      line-height: 21px !important;
+    }
+    .stat-lbl {
+      font-size: 9px !important;
+    }
+    .mini-card {
+      padding: 10px 4px !important;
+    }
+    .mini-name {
+      font-size: 11px !important;
+    }
+  }
+</style>
+</head>
+
+<body style="margin:0;padding:0;background-color:#030714;">
+
+<!-- Preheader -->
+<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#030714;font-size:1px;line-height:1px;">
+  10 teams. 65 tech cards. &#8377;100 Cr virtual money. Only the first 10 complete teams get a paddle &mdash; Dec 12, 4:00 PM.
+  &#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;&#8199;&#847;
+</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#030714" style="width:100%;background-color:#030714;background-image:radial-gradient(circle at 50% 0%,#121E4D 0%,#030714 60%);">
+  <tr>
+    <td class="outer-pad" align="center" style="padding:26px 14px;">
+
+      <!--[if mso]>
+      <table role="presentation" width="620" cellpadding="0" cellspacing="0" border="0" align="center">
+      <tr><td>
+      <![endif]-->
+      <table role="presentation" class="wrap" width="620" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:620px;margin:0 auto;">
+
+        <!-- MASTER STADIUM FRAME -->
+        <tr>
+          <td bgcolor="#070D24" style="background-color:#070D24;border:1px solid #2A3875;border-top:3px solid #F5A623;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,0.65);">
+            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+
+              <!-- HERO STADIUM HEADER -->
+              <tr>
+                <td class="pad" align="center" background="assets/hero-stadium-bg.jpg" style="padding:22px 28px 26px 28px;background-color:#070D24;background-image:url('assets/hero-stadium-bg.jpg');background-size:cover;background-position:center top;background-repeat:no-repeat;">
+
+                  <!-- Integrated Brand Logos -->
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 18px 0;">
+                    <tr>
+                      <td align="left" valign="middle">
+                        <img class="logo-vitap" src="assets/vitap%20logo.png" alt="VIT-AP University" width="138" style="width:138px;max-width:100%;height:auto;color:#FAF6EC;font:bold 13px Arial,sans-serif;">
+                      </td>
+                      <td align="right" valign="middle">
+                        <img class="logo-acm" src="assets/ACM%20VIT%20AP%20LOGO.png" alt="ACM Student Chapter, VIT-AP" width="54" height="54" style="width:54px;height:54px;border-radius:50%;box-shadow:0 0 16px rgba(56,189,248,0.28);color:#FAF6EC;font:bold 13px Arial,sans-serif;">
+                      </td>
+                    </tr>
+                  </table>
+
+                  <!-- Stencil Display Title -->
+                  <h1 class="h1 black-ops-one-regular" style="margin:0 0 10px 0;font-family:'Black Ops One',Georgia,'Times New Roman',serif;font-weight:400;font-size:62px;line-height:66px;letter-spacing:1.5px;color:#F5C451;text-shadow:0 4px 24px rgba(245,166,35,0.28);">
+                    Bid-a-Stack
+                  </h1>
+
+                  <!-- Championship Ribbon Subtitle -->
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center" style="margin:0 auto 16px auto;">
+                    <tr>
+                      <td style="background-color:#131E4F;background-image:linear-gradient(90deg,#0A112E 0%,#1E2F78 50%,#0A112E 100%);border-top:1px solid #D99B26;border-bottom:1px solid #D99B26;padding:6px 26px;">
+                        <div class="sub-hero" style="font:bold 15px/20px Arial,Helvetica,sans-serif;letter-spacing:3px;text-transform:uppercase;color:#FAF6EC;">
+                          The Tech IPL Auction
+                        </div>
+                      </td>
+                    </tr>
+                  </table>
+
+                  <p style="margin:0 auto 20px auto;max-width:450px;font:15px/23px Arial,Helvetica,sans-serif;color:#CBD5E1;">
+                    Think fast, bid loud, and outsmart 9 other teams with &#8377;100 Cr in virtual money. Build the best 6-card tech stack in the room.
+                  </p>
+
+                  <!-- Gold-Outlined Broadcast Telemetry Bar -->
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;background-color:#0A1230;border:1px solid #B57F1E;border-radius:10px;">
+                    <tr>
+                      <td width="33.33%" align="center" style="padding:12px 6px;border-right:1px solid #2A3875;">
+                        <div class="stat-num" style="font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:21px;line-height:24px;color:#F5C451;">10</div>
+                        <div class="stat-lbl" style="font:bold 10px/14px Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase;color:#94A3B8;margin-top:2px;">Teams Only</div>
+                      </td>
+                      <td width="33.33%" align="center" style="padding:12px 6px;border-right:1px solid #2A3875;">
+                        <div class="stat-num" style="font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:21px;line-height:24px;color:#FAF6EC;">65</div>
+                        <div class="stat-lbl" style="font:bold 10px/14px Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase;color:#94A3B8;margin-top:2px;">Tech Cards</div>
+                      </td>
+                      <td width="33.33%" align="center" style="padding:12px 6px;">
+                        <div class="stat-num" style="font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:21px;line-height:24px;color:#FF7A29;">&#8377;100 Cr</div>
+                        <div class="stat-lbl" style="font:bold 10px/14px Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase;color:#94A3B8;margin-top:2px;">Virtual Purse</div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <!-- LIVE AUCTION STAGE SHOWCASE (AUCTIONEER + DARK-GOLD LOT #42) -->
+              <tr>
+                <td class="pad" align="center" style="padding:0 28px 26px 28px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#050A1C;border:1px solid #243370;border-radius:14px;overflow:hidden;">
+                    <tr>
+                      <td background="assets/stage-auction-bg.jpg" style="padding:18px 18px 0 18px;background-color:#050A1C;background-image:url('assets/stage-auction-bg.jpg');background-size:cover;background-position:center bottom;background-repeat:no-repeat;">
+                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                          <tr>
+                            <!-- Auctioneer Column -->
+                            <td class="col" width="35%" align="center" valign="bottom" style="padding-top:14px;">
+                              <img class="auctioner-img" src="assets/auctioner.png" alt="Live Auctioneer at the podium" width="156" height="229" style="width:156px;max-width:100%;height:auto;margin:0 auto;">
+                            </td>
+
+                            <td class="gap" width="3%">&nbsp;</td>
+
+                            <!-- Dark-Gold Glass Lot #42 Card -->
+                            <td class="col" width="62%" valign="middle" style="padding-bottom:18px;">
+                              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0B122E;border:1.5px solid #E5A93B;border-radius:12px;overflow:hidden;box-shadow:0 12px 32px rgba(0,0,0,0.5), 0 0 20px rgba(229,169,59,0.12);">
+                                <!-- Card Header -->
+                                <tr>
+                                  <td style="padding:12px 15px 10px 15px;border-bottom:1px solid #1E2C61;">
+                                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                                      <tr>
+                                        <td align="left" valign="middle">
+                                          <span style="display:inline-block;background-color:#F5C451;color:#070D24;border-radius:4px;padding:3px 9px;font:bold 10px/13px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;">Lot #042</span>
+                                        </td>
+                                        <td align="right" valign="middle">
+                                          <span style="display:inline-block;background-color:#111B47;border:1px solid #354791;color:#E2E8F0;border-radius:4px;padding:3px 9px;font:bold 9px/13px Arial,sans-serif;letter-spacing:0.8px;text-transform:uppercase;">Backend / DB</span>
+                                        </td>
+                                      </tr>
+                                    </table>
+                                  </td>
+                                </tr>
+
+                                <!-- Card Subject -->
+                                <tr>
+                                  <td style="padding:13px 15px 11px 15px;">
+                                    <table role="presentation" cellpadding="0" cellspacing="0" border="0">
+                                      <tr>
+                                        <td valign="middle" style="padding-right:11px;">
+                                          <img src="assets/postgre.png" alt="PostgreSQL" width="40" height="40" style="width:40px;height:40px;">
+                                        </td>
+                                        <td valign="middle">
+                                          <div class="lot-title" style="font-family:Arial,Helvetica,sans-serif;font-weight:bold;font-size:26px;line-height:30px;color:#FFFFFF;">PostgreSQL</div>
+                                          <div style="font:11px/16px Arial,sans-serif;color:#94A3B8;margin-top:2px;">Open-Source Database</div>
+                                        </td>
+                                      </tr>
+                                    </table>
+                                  </td>
+                                </tr>
+
+                                <!-- 3-Column Spec Row -->
+                                <tr>
+                                  <td style="padding:0 15px 12px 15px;">
+                                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;background-color:#070C20;border:1px solid #1E2C61;border-radius:8px;">
+                                      <tr>
+                                        <td width="33.33%" align="center" style="padding:8px 3px;border-right:1px solid #1E2C61;">
+                                          <div style="font:bold 9px/12px Arial,sans-serif;letter-spacing:0.6px;text-transform:uppercase;color:#94A3B8;">Base Price</div>
+                                          <div style="font:bold 13px/17px Arial,sans-serif;color:#FFFFFF;margin-top:2px;">&#8377;4 Cr</div>
+                                        </td>
+                                        <td width="33.33%" align="center" style="padding:8px 3px;border-right:1px solid #1E2C61;">
+                                          <div style="font:bold 9px/12px Arial,sans-serif;letter-spacing:0.6px;text-transform:uppercase;color:#94A3B8;">Rating</div>
+                                          <div style="font:bold 13px/17px Arial,sans-serif;color:#F5C451;margin-top:2px;">&#9733; 8/10</div>
+                                        </td>
+                                        <td width="33.33%" align="center" style="padding:8px 3px;">
+                                          <div style="font:bold 9px/12px Arial,sans-serif;letter-spacing:0.6px;text-transform:uppercase;color:#94A3B8;">Secret</div>
+                                          <div style="font:bold 13px/17px Arial,sans-serif;letter-spacing:2px;color:#F5C451;margin-top:2px;">&#9608;&#9608;</div>
+                                        </td>
+                                      </tr>
+                                    </table>
+                                  </td>
+                                </tr>
+
+                                <!-- Sold Ticker & Stamp -->
+                                <tr>
+                                  <td style="padding:0 12px 12px 12px;">
+                                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#060A1A;border:1px solid #7C4D12;border-radius:8px;">
+                                      <tr>
+                                        <td align="left" valign="middle" style="padding:10px 14px;">
+                                          <div style="font:bold 9px/12px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:#CBD5E1;">Sold For</div>
+                                          <div class="bid-amount" style="font-family:'Courier New',Courier,monospace;font-weight:bold;font-size:26px;line-height:30px;color:#F5C451;margin-top:2px;">&#8377;12 Cr</div>
+                                        </td>
+                                        <td align="right" valign="middle" style="padding:10px 14px;">
+                                          <div style="display:inline-block;border:2.5px solid #EF4444;border-radius:5px;padding:4px 11px;font:bold 16px/18px Arial,Helvetica,sans-serif;letter-spacing:2px;color:#EF4444;background-color:rgba(239,68,68,0.1);transform:rotate(-8deg);">SOLD</div>
+                                        </td>
+                                      </tr>
+                                    </table>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td height="3" bgcolor="#2A3875" style="background-color:#2A3875;background-image:linear-gradient(90deg,#1E2C61 0%,#E5A93B 50%,#1E2C61 100%);font-size:0;line-height:0;">&nbsp;</td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <!-- 2-COLUMN PLAYBOOK: HOW IT WORKS + BUILD YOUR 6-CARD STACK -->
+              <tr>
+                <td class="pad" style="padding:0 28px 26px 28px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#0A112E;border:1px solid #243370;border-radius:14px;">
+                    <tr>
+                      <td style="padding:22px 20px;">
+                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                          <tr>
+
+                            <!-- LEFT: HOW IT WORKS (4 STEPS) -->
+                            <td class="col" width="48%" valign="top">
+                              <div style="font:bold 11px/14px Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#94A3B8;margin-bottom:2px;">The Rules</div>
+                              <div style="font:bold 19px/24px Arial,Helvetica,sans-serif;letter-spacing:0.5px;color:#F5C451;margin-bottom:14px;">HOW IT WORKS</div>
+
+                              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                                <tr>
+                                  <td width="32" valign="top" style="padding:0 0 11px 0;">
+                                    <div style="width:22px;height:22px;line-height:22px;text-align:center;border-radius:5px;font:bold 11px/22px Arial,sans-serif;color:#070D24;background-color:#F5C451;">01</div>
+                                  </td>
+                                  <td valign="top" style="padding:0 0 11px 0;border-bottom:1px solid #162252;">
+                                    <div style="font:bold 12px/15px Arial,sans-serif;letter-spacing:0.5px;text-transform:uppercase;color:#FFFFFF;">Get Your Purse</div>
+                                    <div style="font:12px/17px Arial,sans-serif;color:#CBD5E1;margin-top:2px;">Start with <strong style="color:#F5C451;">&#8377;100 Cr</strong> (virtual money) for your squad of 3.</div>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td width="32" valign="top" style="padding:11px 0;">
+                                    <div style="width:22px;height:22px;line-height:22px;text-align:center;border-radius:5px;font:bold 11px/22px Arial,sans-serif;color:#070D24;background-color:#F5C451;">02</div>
+                                  </td>
+                                  <td valign="top" style="padding:11px 0;border-bottom:1px solid #162252;">
+                                    <div style="font:bold 12px/15px Arial,sans-serif;letter-spacing:0.5px;text-transform:uppercase;color:#FFFFFF;">Bid on Tech Cards</div>
+                                    <div style="font:12px/17px Arial,sans-serif;color:#CBD5E1;margin-top:2px;">Raise your paddle for <strong style="color:#FFFFFF;">65 cards</strong> like Python, React &amp; NVIDIA GPU.</div>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td width="32" valign="top" style="padding:11px 0;">
+                                    <div style="width:22px;height:22px;line-height:22px;text-align:center;border-radius:5px;font:bold 11px/22px Arial,sans-serif;color:#070D24;background-color:#F5C451;">03</div>
+                                  </td>
+                                  <td valign="top" style="padding:11px 0;border-bottom:1px solid #162252;">
+                                    <div style="font:bold 12px/15px Arial,sans-serif;letter-spacing:0.5px;text-transform:uppercase;color:#FFFFFF;">Build Your Stack</div>
+                                    <div style="font:12px/17px Arial,sans-serif;color:#CBD5E1;margin-top:2px;">Finish with <strong style="color:#FFFFFF;">6 cards</strong>: 1 language, 1 frontend, 1 backend/DB, 1 AI/cloud/HW &amp; 2 wildcards.</div>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td width="32" valign="top" style="padding-top:11px;">
+                                    <div style="width:22px;height:22px;line-height:22px;text-align:center;border-radius:5px;font:bold 11px/22px Arial,sans-serif;color:#070D24;background-color:#FF6A1A;">04</div>
+                                  </td>
+                                  <td valign="top" style="padding-top:11px;">
+                                    <div style="font:bold 12px/15px Arial,sans-serif;letter-spacing:0.5px;text-transform:uppercase;color:#FF8E47;">Outplay Rivals</div>
+                                    <div style="font:12px/17px Arial,sans-serif;color:#CBD5E1;margin-top:2px;">Use Right to Match &amp; sabotage cards. Sealed problem &amp; secret scores count up <strong style="color:#F5C451;">#10 to #1</strong>!</div>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+
+                            <td class="gap" width="4%">&nbsp;</td>
+
+                            <!-- RIGHT: BUILD YOUR 6-CARD STACK VISUAL -->
+                            <td class="col" width="48%" valign="top">
+                              <div align="center" style="font:bold 11px/14px Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;color:#94A3B8;margin-bottom:2px;">Build Your</div>
+                              <div align="center" style="font:bold 19px/24px Arial,Helvetica,sans-serif;letter-spacing:0.5px;color:#F5C451;margin-bottom:12px;">6-CARD STACK</div>
+
+                              <!-- 3x2 Tech Stack Cards -->
+                              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="table-layout:fixed;">
+                                <tr>
+                                  <td class="mini-card" width="31.33%" align="center" valign="middle" style="background-color:#071330;border:1px solid #2A4B8D;border-radius:8px;padding:11px 4px;">
+                                    <img src="assets/python.svg" alt="Python" width="28" height="28" style="width:28px;height:28px;margin:0 auto;">
+                                    <div class="mini-name" style="font:bold 11px/14px Arial,sans-serif;color:#F8FAFC;margin-top:6px;">Python</div>
+                                  </td>
+                                  <td width="3%" style="font-size:0;line-height:0;">&nbsp;</td>
+                                  <td class="mini-card" width="31.33%" align="center" valign="middle" style="background-color:#071330;border:1px solid #2A4B8D;border-radius:8px;padding:11px 4px;">
+                                    <img src="assets/react.svg" alt="React" width="28" height="28" style="width:28px;height:28px;margin:0 auto;">
+                                    <div class="mini-name" style="font:bold 11px/14px Arial,sans-serif;color:#F8FAFC;margin-top:6px;">React</div>
+                                  </td>
+                                  <td width="3%" style="font-size:0;line-height:0;">&nbsp;</td>
+                                  <td class="mini-card" width="31.33%" align="center" valign="middle" style="background-color:#071330;border:1px solid #2A4B8D;border-radius:8px;padding:11px 4px;">
+                                    <img src="assets/postgre.png" alt="PostgreSQL" width="28" height="28" style="width:28px;height:28px;margin:0 auto;">
+                                    <div class="mini-name" style="font:bold 10px/13px Arial,sans-serif;color:#F8FAFC;margin-top:6px;">PostgreSQL</div>
+                                  </td>
+                                </tr>
+                                <tr>
+                                  <td colspan="5" height="8" style="font-size:0;line-height:0;">&nbsp;</td>
+                                </tr>
+                                <tr>
+                                  <td class="mini-card" width="31.33%" align="center" valign="middle" style="background-color:#071330;border:1px solid #2A4B8D;border-radius:8px;padding:11px 4px;">
+                                    <img src="assets/aws.svg" alt="AWS" width="28" height="28" style="width:28px;height:28px;margin:0 auto;">
+                                    <div class="mini-name" style="font:bold 11px/14px Arial,sans-serif;color:#F8FAFC;margin-top:6px;">AWS</div>
+                                  </td>
+                                  <td width="3%" style="font-size:0;line-height:0;">&nbsp;</td>
+                                  <td class="mini-card" width="31.33%" align="center" valign="middle" style="background-color:#071330;border:1px solid #D99B26;border-radius:8px;padding:11px 4px;">
+                                    <img src="assets/nvidia.svg" alt="NVIDIA GPU" width="28" height="28" style="width:28px;height:28px;margin:0 auto;">
+                                    <div class="mini-name" style="font:bold 10px/13px Arial,sans-serif;color:#F8FAFC;margin-top:6px;">NVIDIA GPU</div>
+                                  </td>
+                                  <td width="3%" style="font-size:0;line-height:0;">&nbsp;</td>
+                                  <td class="mini-card" width="31.33%" align="center" valign="middle" style="background-color:#071330;border:1px solid #D99B26;border-radius:8px;padding:11px 4px;">
+                                    <img src="assets/kafka.svg" alt="Kafka" width="28" height="28" style="width:28px;height:28px;margin:0 auto;">
+                                    <div class="mini-name" style="font:bold 11px/14px Arial,sans-serif;color:#F8FAFC;margin-top:6px;">Kafka</div>
+                                  </td>
+                                </tr>
+                              </table>
+
+                              <!-- Remaining Balance Ticker -->
+                              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:12px;background-color:#060B1D;border:1px solid #B57F1E;border-radius:8px;">
+                                <tr>
+                                  <td align="left" valign="middle" style="padding:10px 12px;font:bold 10px/14px Arial,sans-serif;letter-spacing:0.8px;text-transform:uppercase;color:#94A3B8;">
+                                    Remaining Balance
+                                  </td>
+                                  <td align="right" valign="middle" style="padding:10px 12px;font:bold 17px/20px 'Courier New',monospace;color:#F5C451;">
+                                    &#8377;34 Cr
+                                  </td>
+                                </tr>
+                              </table>
+
+                              <!-- Endgame Reveal Card (balances left column height) -->
+                              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:10px;background-color:#070E28;border:1px solid #243370;border-radius:8px;">
+                                <tr>
+                                  <td align="center" style="padding:11px 12px;">
+                                    <div style="font:bold 10px/13px Arial,sans-serif;letter-spacing:1.1px;text-transform:uppercase;color:#FF8E47;">Endgame Reveal</div>
+                                    <div style="font:12px/17px Arial,sans-serif;color:#CBD5E1;margin-top:3px;">
+                                      Sealed problem opens &rarr; Secret scores unlock &rarr; <strong style="color:#F5C451;">#10 to #1</strong> live!
+                                    </div>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <!-- SCARCITY / READY TO ENTER BANNER -->
+              <tr>
+                <td class="pad" style="padding:0 28px 26px 28px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#1C0F0B;background-image:linear-gradient(135deg,#2E140B 0%,#140B1A 55%,#2E140B 100%);border:1.5px solid #FF6A1A;border-radius:14px;">
+                    <tr>
+                      <td align="center" style="padding:20px 22px;">
+                        <div style="font:bold 11px/14px Arial,sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:#FF8E47;margin-bottom:5px;">
+                          First Come, First Served
+                        </div>
+                        <div style="font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:23px;line-height:28px;color:#FFFFFF;">
+                          Only 10 teams get a paddle!
+                        </div>
+                        <div style="font:14px/22px Arial,sans-serif;color:#F2D7CE;margin:6px auto 0 auto;max-width:460px;">
+                          Once 10 <strong style="color:#FFFFFF;">complete teams of 3</strong> register, bidding seats close. Solo? Grab a Viewer Gallery seat and win treats in the mid-break trivia!
+                        </div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <!-- EVENT DETAILS (MATCHDAY BAR) -->
+              <tr>
+                <td class="pad" style="padding:0 28px 26px 28px;">
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <td class="col" width="48%" valign="top" style="background-color:#0B122E;border:1px solid #243370;border-radius:10px;padding:14px 16px;">
+                        <div style="font:bold 10px/14px Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#94A3B8;margin-bottom:3px;">Date</div>
+                        <div style="font:bold 15px/21px Arial,sans-serif;color:#FFFFFF;">Saturday, 12 December 2026</div>
+                      </td>
+                      <td class="gap" width="4%">&nbsp;</td>
+                      <td class="col" width="48%" valign="top" style="background-color:#0B122E;border:1px solid #243370;border-radius:10px;padding:14px 16px;">
+                        <div style="font:bold 10px/14px Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#94A3B8;margin-bottom:3px;">Time</div>
+                        <div style="font:bold 15px/21px Arial,sans-serif;color:#FFFFFF;">4:00 PM to 6:00 PM</div>
+                      </td>
+                    </tr>
+                    <tr>
+                      <td colspan="3" height="10" style="font-size:0;line-height:0;">&nbsp;</td>
+                    </tr>
+                    <tr>
+                      <td class="col" width="48%" valign="top" style="background-color:#0B122E;border:1px solid #243370;border-radius:10px;padding:14px 16px;">
+                        <div style="font:bold 10px/14px Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#94A3B8;margin-bottom:3px;">Venue</div>
+                        <div style="font:bold 15px/21px Arial,sans-serif;color:#FFFFFF;">To be announced</div>
+                      </td>
+                      <td class="gap" width="4%">&nbsp;</td>
+                      <td class="col" width="48%" valign="top" style="background-color:#F5C451;background-image:linear-gradient(135deg,#FFD66B 0%,#F5A623 100%);border:1px solid #F5C451;border-radius:10px;padding:14px 16px;">
+                        <div style="font:bold 10px/14px Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase;color:#543B06;margin-bottom:3px;">Perks</div>
+                        <div style="font:bold 15px/21px Arial,sans-serif;color:#070D24;">OD provided</div>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <!-- REGISTRATION PASSES (TEAM + VIEWER) -->
+              <tr id="pick-your-seat">
+                <td class="pad" style="padding:24px 28px 32px 28px;border-top:1px solid #1E2C61;">
+                  <div align="center" style="font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:24px;line-height:30px;color:#FFFFFF;margin:0 0 4px 0;">
+                    Claim your seat before it&#39;s gone
+                  </div>
+                  <div align="center" style="font:14px/20px Arial,sans-serif;color:#94A3B8;margin:0 0 20px 0;">
+                    Scan a QR code or tap a button below &mdash; takes 30 seconds.
+                  </div>
+
+                  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                    <tr>
+                      <!-- Team Pass -->
+                      <td class="col" width="48%" valign="top" align="center" style="background-color:#0B122E;border:1.5px solid #FF6A1A;border-radius:12px;overflow:hidden;">
+                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                          <tr>
+                            <td bgcolor="#FF6A1A" align="center" style="background-color:#FF6A1A;background-image:linear-gradient(90deg,#FF6A1A 0%,#F5A623 100%);padding:9px 12px;font:bold 10px/14px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#070D24;">
+                              Team Paddle Pass &middot; 10 Spots
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="center" style="padding:18px 16px 20px 16px;">
+                              <div style="font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:20px;line-height:25px;color:#FFFFFF;">Bid with your squad</div>
+                              <div style="font:13px/18px Arial,sans-serif;color:#CBD5E1;margin:4px 0 14px 0;min-height:36px;">Bring your team of 3 &mdash; only 10 paddles up for grabs!</div>
+                              <img src="assets/team%20registration.jpeg" alt="QR code for team registration" width="144" height="144" style="width:144px;height:144px;box-sizing:border-box;margin:0 auto;background-color:#ffffff;border:2px solid #F5C451;border-radius:8px;padding:4px;">
+                              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:16px;">
+                                <tr>
+                                  <td align="center" bgcolor="#FF6A1A" style="background-color:#FF6A1A;background-image:linear-gradient(90deg,#FF6A1A 0%,#F5A623 100%);border-radius:8px;">
+                                    <a class="btn-gold" href="https://docs.google.com/forms/d/e/1FAIpQLSdQR_jap4XyiOOtnXhmLUzFApFrfTX--Nr8U_YiOwtJCHELDg/viewform" target="_blank" rel="noopener noreferrer" style="display:block;padding:13px 16px;font:bold 14px/18px Arial,sans-serif;color:#070D24;border-radius:8px;">Lock in my team &rarr;</a>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+
+                      <td class="gap" width="4%">&nbsp;</td>
+
+                      <!-- Viewer Pass -->
+                      <td class="col" width="48%" valign="top" align="center" style="background-color:#0B122E;border:1.5px solid #2D3E8A;border-radius:12px;overflow:hidden;">
+                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                          <tr>
+                            <td bgcolor="#131E4F" align="center" style="background-color:#131E4F;padding:9px 12px;font:bold 10px/14px Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;color:#F5C451;border-bottom:1px solid #2D3E8A;">
+                              Viewer Gallery Pass
+                            </td>
+                          </tr>
+                          <tr>
+                            <td align="center" style="padding:18px 16px 20px 16px;">
+                              <div style="font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:20px;line-height:25px;color:#FFFFFF;">Watch &amp; win treats</div>
+                              <div style="font:13px/18px Arial,sans-serif;color:#CBD5E1;margin:4px 0 14px 0;min-height:36px;">Come solo, cheer the bidding war, and win mid-break trivia!</div>
+                              <img src="assets/viewer%20registration.jpeg" alt="QR code for viewer gallery registration" width="144" height="144" style="width:144px;height:144px;box-sizing:border-box;margin:0 auto;background-color:#ffffff;border:2px solid #2D3E8A;border-radius:8px;padding:4px;">
+                              <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:16px;">
+                                <tr>
+                                  <td align="center" bgcolor="#131E4F" style="background-color:#131E4F;border:1px solid #F5C451;border-radius:8px;">
+                                    <a class="btn-navy" href="https://docs.google.com/forms/d/e/1FAIpQLSeRnECSOatzZF61822HwAkHDclMf4BpPWLsGuRDiBUnBqTMXg/viewform" target="_blank" rel="noopener noreferrer" style="display:block;padding:12px 16px;font:bold 14px/18px Arial,sans-serif;color:#F5C451;border-radius:8px;">Grab my seat &rarr;</a>
+                                  </td>
+                                </tr>
+                              </table>
+                            </td>
+                          </tr>
+                        </table>
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+              <!-- FOOTER WITH AUCTION HALL ILLUSTRATION -->
+              <tr>
+                <td bgcolor="#080D24" style="background-color:#080D24;border-top:1px solid #1E2C61;padding:12px 0 0 0;">
+                  <img src="assets/auction-hall-footer.jpg" alt="Bid-a-Stack auction hall with the auctioneer on stage and teams raising bidding paddles" width="618" style="width:100%;max-width:620px;height:auto;display:block;border:0;">
+                </td>
+              </tr>
+              <tr>
+                <td class="pad" align="center" bgcolor="#080D24" style="background-color:#080D24;padding:16px 28px 26px 28px;">
+                  <div style="font-family:Georgia,'Times New Roman',serif;font-weight:bold;font-size:17px;line-height:23px;color:#F5C451;margin-bottom:14px;">ACM Student Chapter, VIT-AP University</div>
+                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" align="center">
+                    <tr>
+                      <td valign="middle" style="padding-right:16px;">
+                        <img src="assets/vitap%20logo.png" alt="VIT-AP University" width="136" style="width:136px;max-width:100%;height:auto;color:#FAF6EC;font:bold 13px Arial,sans-serif;">
+                      </td>
+                      <td width="1" bgcolor="#2A3570" style="width:1px;background-color:#2A3570;font-size:0;line-height:0;">&nbsp;</td>
+                      <td valign="middle" style="padding-left:16px;">
+                        <img src="assets/ACM%20VIT%20AP%20LOGO.png" alt="ACM Student Chapter, VIT-AP" width="48" height="48" style="width:48px;height:48px;border-radius:50%;color:#FAF6EC;font:bold 13px Arial,sans-serif;">
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+
+            </table>
+          </td>
+        </tr>
+
+      </table>
+      <!--[if mso]>
+      </td></tr>
+      </table>
+      <![endif]-->
+
+    </td>
+  </tr>
+</table>
+</body>
+</html>
